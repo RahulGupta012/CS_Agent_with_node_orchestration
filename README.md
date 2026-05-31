@@ -86,11 +86,11 @@ Example:
 ```env
 GOOGLE_API_KEY=your_api_key
 
-DATABASE_URL=postgresql+psycopg2://rahulgupta:root@postgres:5432/Customer_database
+DATABASE_URL=postgresql+psycopg2://username:password@postgres:5432/db_name
 
-POSTGRES_USER=rahulgupta
-POSTGRES_PASSWORD=root
-POSTGRES_DB=Customer_database
+POSTGRES_USER=username
+POSTGRES_PASSWORD=password
+POSTGRES_DB=db_name
 ```
 
 
