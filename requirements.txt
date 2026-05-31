@@ -1,0 +1,19 @@
+langchain
+langgraph
+langchain-google-genai
+google-generativeai
+
+
+python-dotenv
+pydantic
+typing-extensions
+sqlalchemy
+# psycopg2
+psycopg2-binary
+fastapi
+uvicorn
+langchain-community
+chromadb
+sentence-transformers
+langchain_chroma
+streamlit

@@ -1,0 +1,58 @@
+ACME E-Commerce Refund & Exchange Policy
+
+1. Refund Eligibility Window
+
+* Customers may request a refund within 30 calendar days of delivery.
+* Refund requests submitted after 30 days will be denied.
+
+2. Final Sale Products
+
+* Products marked as "Final Sale" are not eligible for refunds or exchanges.
+* Promotional clearance items are considered final sale.
+
+3. Damaged Products
+
+* Products received damaged are eligible for a full refund.
+* Evidence such as images may be requested.
+
+4. High-Value Refunds
+
+* Any refund request exceeding $500 must be escalated to a human support manager.
+* The AI agent cannot automatically approve these requests.
+
+5. Cosmetic Products
+
+* Opened or used cosmetic products are non-refundable.
+* Unopened cosmetic products may be refunded within the standard refund window.
+
+6. Excessive Refund Activity
+
+* Customers with more than three refund requests within the last 60 days must be escalated for manual review.
+
+7. Cancelled Orders
+
+* Orders cancelled before shipment are eligible for cancellation confirmation but not refund processing.
+* Orders already refunded cannot be refunded again.
+
+8. Duplicate Requests
+
+* Duplicate refund requests for the same order must be denied.
+
+9. Exchange Policy
+
+* Exchanges are permitted within 30 days of delivery.
+* Final sale items cannot be exchanged.
+* Exchanges are subject to product availability.
+
+10. Order Status Requests
+
+* Customers may request order tracking information at any time.
+* The AI agent should retrieve the latest order status from the CRM system.
+
+11. Human Escalation Conditions
+
+* Refund amount greater than $500.
+* More than three refunds in 60 days.
+* Suspected fraud.
+* Missing order information.
+* Customer disputes.
