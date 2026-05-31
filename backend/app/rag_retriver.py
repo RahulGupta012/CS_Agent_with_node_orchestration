@@ -5,6 +5,8 @@ embeddings = HuggingFaceEmbeddings(
     model_name="sentence-transformers/all-MiniLM-L6-v2"
 )
 
+#setuping the chroma db.
+
 vector_store = Chroma(
     persist_directory="./chroma_db",
     embedding_function=embeddings

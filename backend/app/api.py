@@ -12,9 +12,8 @@ from graph import graph
 app = FastAPI()
 
 
-# ===================================
+
 # REQUEST MODELS
-# ===================================
 
 class CustomerRequest(BaseModel):
     customer_id: str
@@ -26,9 +25,7 @@ class ChatRequest(BaseModel):
     query: str
 
 
-# ===================================
 # CUSTOMER LOGIN API
-# ===================================
 
 @app.post("/customer-login")
 def customer_login(
@@ -75,9 +72,7 @@ def customer_login(
     }
 
 
-# ===================================
 # CHAT API
-# ===================================
 
 @app.post("/chat")
 def chat(

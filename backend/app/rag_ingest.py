@@ -9,6 +9,7 @@ with open(
 ) as f:
     text = f.read()
 
+#test splitter
 splitter = RecursiveCharacterTextSplitter(
     chunk_size=500,
     chunk_overlap=100
@@ -16,6 +17,7 @@ splitter = RecursiveCharacterTextSplitter(
 
 chunks = splitter.create_documents([text])
 
+#embedding model from sentence transformer.
 embeddings = HuggingFaceEmbeddings(
     model_name="sentence-transformers/all-MiniLM-L6-v2"
 )

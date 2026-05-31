@@ -3,6 +3,9 @@ from db_config import engine
 import psycopg2
 
 
+
+# duntion for customer infotmation
+
 def customer_info(customer_id: str):
 
     query = text("""
@@ -107,7 +110,8 @@ def get_refund_count(customer_id):
         return result.scalar()
     
     
-    
+  # get recent order for showing the as the option for the user.
+  
     
 def get_recent_orders(customer_id: str, limit: int = 5):
 

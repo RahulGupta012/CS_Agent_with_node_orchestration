@@ -44,7 +44,7 @@ The agent follows a multi-step workflow:
 
 1. Receive customer query
 2. Fetch customer and order context from PostgreSQL
-3. Retrieve additional knowledge from the vector store (RAG)
+3. Retrieve additional Company policy knowledge from the vector store (RAG)
 4. Generate reasoning and resolution using the LLM
 5. Return the final response to the frontend
 
@@ -53,6 +53,7 @@ The agent follows a multi-step workflow:
 ## Agent Loop Overview
 
 The LangGraph workflow executes the following loop:
+
 
 User Query
 ↓

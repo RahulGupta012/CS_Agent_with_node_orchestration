@@ -1,6 +1,8 @@
 from agent import llm
 
 
+# genrating the response using LLM based on the decision and the policy context.
+
 def response_generator_node(state):
 
     decision = state["decision"]

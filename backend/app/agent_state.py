@@ -29,13 +29,10 @@ class AgentState(TypedDict):
     logs: list
     
     
-# def tool_router_node(state):
 
-#     intent = state["intent"]["intent"]
 
-#     return {
-#         "selected_tool": intent
-#     }
+# here defining the nodes for the graph.
+
 def tool_router_node(state):
 
     intent = state["intent"]["intent"]
@@ -48,6 +45,8 @@ def tool_router_node(state):
             "intent": intent
         }
     )
+
+# if user put some unwanted information which we cant process and not relevant.
 
     if intent == "unknown":
 
@@ -80,7 +79,8 @@ def tool_router_node(state):
     }
     
 
-
+# This will do the query from database accroding to the intent of the user.
+# it brings the relevant information from database.
 
 def fetch_context_node(state):
     
@@ -173,6 +173,8 @@ def fetch_context_node(state):
 # print(state)
 
 
+
+# this is the RAG node which bring the relevant policy chunks by using three inputs.
 
 def retrieve_policy_node(state):
 

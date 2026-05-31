@@ -1,5 +1,7 @@
 from datetime import date
 
+# condtional logic for the decision engine node
+# according to the terms of the comapany.
 
 def decision_engine_node(state):
 

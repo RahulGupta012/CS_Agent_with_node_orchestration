@@ -11,18 +11,14 @@ from pydantic import BaseModel, Field
 from dotenv import load_dotenv
 
 
-# =========================================
 # LOAD ENV
-# =========================================
 
 load_dotenv()
 
 # load_dotenv("../.env")
 
 
-# =========================================
 # GEMINI LLM
-# =========================================
 
 llm = ChatGoogleGenerativeAI(
     model="gemini-3.1-flash-lite",
@@ -30,9 +26,7 @@ llm = ChatGoogleGenerativeAI(
 )
 
 
-# =========================================
 # STRUCTURED OUTPUT
-# =========================================
 
 class IntentOutput(BaseModel):
 
@@ -47,9 +41,8 @@ structured_llm = llm.with_structured_output(
 )
 
 
-# =========================================
+
 # LANGGRAPH STATE
-# =========================================
 
 class AgentState(TypedDict):
 
@@ -58,9 +51,7 @@ class AgentState(TypedDict):
     intent: dict
 
 
-# =========================================
 # PROMPT
-# =========================================
 
 prompt = ChatPromptTemplate.from_messages(
     [
@@ -94,9 +85,7 @@ prompt = ChatPromptTemplate.from_messages(
 )
 
 
-# =========================================
 # NODE
-# =========================================
 
 def extract_intent_node(state: AgentState):
 
@@ -111,9 +100,8 @@ def extract_intent_node(state: AgentState):
     }
 
 
-# =========================================
 # BUILD GRAPH
-# =========================================
+
 
 graph_builder = StateGraph(AgentState)
 
@@ -134,9 +122,7 @@ graph_builder.add_edge(
 graph = graph_builder.compile()
 
 
-# =========================================
 # TEST
-# =========================================
 
 # if __name__ == "__main__":
 
