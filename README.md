@@ -1,4 +1,18 @@
-# WorkNoon Query Resolution Agent
+# Query Resolution Agent
+
+<p align="center">
+  <img src="https://img.shields.io/badge/AI-Powered-blueviolet">
+  <img src="https://img.shields.io/badge/LLM-Gemini-orange">
+  <img src="https://img.shields.io/badge/Architecture-Agentic%20RAG-green">
+  <img src="https://img.shields.io/badge/Backend-FastAPI-009688">
+  <img src="https://img.shields.io/badge/SQLAlchemy-ORM-D71F00">
+  <img src="https://img.shields.io/badge/LangChain-LLM%20Orchestration-1C3C3C">
+  <img src="https://img.shields.io/badge/LangGraph-Agent%20Workflow-4B32C3">
+  <img src="https://img.shields.io/badge/Frontend-Streamlit-FF4B4B">
+  <img src="https://img.shields.io/badge/Database-PostgreSQL-4169E1">
+  <img src="https://img.shields.io/badge/Containerized-Docker-2496ED">
+</p>
+
 
 ## Overview
 
@@ -156,19 +170,7 @@ docker compose up --build -d
 
 ---
 
-## Technology Stack
 
-* Python 3.11
-* FastAPI
-* Streamlit
-* PostgreSQL
-* SQLAlchemy
-* LangChain
-* LangGraph
-* Docker
-* Docker Compose
-
----
 
 ## Project Structure
 
